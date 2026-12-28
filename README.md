@@ -5,16 +5,6 @@
 
 ---
 
-## 프로젝트 개요
-
-| 항목 | 내용 |
-|---|---|
-| 성명 | 하지원 (HA JIWON) |
-| 연락처 | 010-2792-8993 · Hajw2675@naver.com |
-| 배포 목적 | GitHub Pages 정적 포트폴리오 |
-| 디자인 컨셉 | Editorial / Professional — 모노크롬 + 크림골드 포인트 1색 |
-| 버전 | v2 (2025.05 전면 리뉴얼) |
-
 ---
 
 ## 파일 구조
@@ -30,19 +20,7 @@ README.md
 
 ---
 
-## 섹션 구성 및 URI 맵
 
-| 섹션 | ID | 주요 내용 |
-|---|---|---|
-| Hero | `#hero` | 이름, 커리어 태그라인, 핵심 수치 4개 |
-| About | `#about` | 자기소개, 기본 정보 카드 |
-| Career Story | `#story` | 3개 챕터 타임라인 (제조→교육→현재) |
-| Performance | `#highlights` | 1년 성과 수치 8개 (학회, 간납사, 영상, DX 등) |
-| Skills | `#skills` | 스킬바 7개 + 태그 클라우드 |
-| Projects | `#projects` | 9개 프로젝트 카드 + 필터 (All/MarTech/Data/Content/Awards/XR) |
-| Education | `#education` | 학력 · 마이크로디그리 3종 · 수상 |
-| Contact | `#contact` | 이메일, 전화, 위치, 입사가능일 |
-| Footer | `#footer` | 저작권, 기술 스택 |
 
 ---
 
